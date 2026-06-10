@@ -1,0 +1,28 @@
+% !TeX TXS-program:compile = txs:///lualatex/[--shell-escape]
+\documentclass[a4paper,14pt,russian]{extreport}
+
+\input{preamble}
+\hypersetup{
+	pdftitle={Проект «Система бронирования билетов»},
+	pdfauthor={Eduard Iskhakov},
+	pdfsubject={Курсовая работа по распределенным системам обработки информации}
+}
+\begin{document}
+	%\includepdf{title.pdf}
+	% \includepdf[pages=-]{calendar.pdf}
+    % \the\cftsubsecindent
+	\setcounter{page}{3}
+	\include{01-abstract}
+	\renewcommand{\contentsname}{\centerline{СОДЕРЖАНИЕ}} % Переименовать table of contents
+        \tableofcontents
+
+	\include{03-intro}
+	\include{10-define}
+	\include{20-preprocess}
+	\include{30-method}
+	\include{40-compare}
+	\include{50-end}
+
+    \include{60-ref}
+	% \include{70-add}
+\end{document}

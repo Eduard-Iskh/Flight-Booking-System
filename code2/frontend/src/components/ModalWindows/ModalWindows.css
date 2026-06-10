@@ -1,0 +1,59 @@
+@tailwind components;
+
+@layer components {
+	.backdrop {
+		@apply fixed inset-0 bg-black/50;
+		z-index: 9990;
+	}
+	.window {
+		@apply fixed flex flex-col left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 px-8 py-6 rounded-3xl min-w-min min-h-max;
+		max-height: calc(100vh - 2rem);
+		max-width: calc(100vw - 2rem);
+		overflow-y: auto;
+		background: rgba(255, 255, 255, 0.88);
+		border: 1px solid rgba(148, 163, 184, 0.18);
+		box-shadow: 0 24px 70px rgba(15, 23, 42, 0.16);
+		backdrop-filter: blur(18px);
+		z-index: 10000;
+	}
+	.window-body {
+		display: grid;
+		row-gap: 10px;
+		column-gap: 0px;
+		overflow-y: auto;
+	}
+	.buttons {
+		@apply flex flex-row h-11 mt-5;
+	}
+
+	.central-buttons {
+		@apply buttons justify-center;
+	}
+	.left-buttons {
+		@apply buttons justify-start;
+	}
+	.right-buttons {
+		@apply buttons justify-end;
+	}
+
+	.confirmation-window {
+		@apply window;
+		width: 34rem;
+	}
+	.info-window {
+		@apply window;
+		width: 38rem;
+	}
+	.add-window {
+		@apply window;
+		width: 38rem;
+	}
+	.filter-window {
+		@apply window;
+		width: 44rem;
+	}
+	.authorization-window {
+		@apply window;
+		width: 38rem;
+	}
+}

@@ -1,0 +1,52 @@
+@tailwind components;
+
+@layer components {
+	.navbar-button {
+		@apply mx-4 text-2xl text-white min-w-max font-semibold tracking-wide transition-colors;
+	}
+	.navbar-button:hover {
+		color: #c9e7ff;
+	}
+
+	.form-button {
+		@apply py-3 px-4 mx-2 w-52 text-white text-lg rounded-2xl border border-white/20 shadow-lg transition-all;
+		background: linear-gradient(135deg, #197aca 0%, #0f5ea8 100%);
+	}
+	.form-button:hover {
+		transform: translateY(-1px);
+		background: linear-gradient(135deg, #1d6db8 0%, #0f4f8b 100%);
+	}
+	.form-optionally-button {
+		@apply py-3 px-4 mx-2 w-52 text-lg rounded-2xl bg-white border shadow-sm transition-all;
+		border-color: #197aca;
+		color: #197aca;
+	}
+
+	.authorize-button {
+		@apply py-2 px-3 mx-2 w-60 text-lg rounded-2xl border bg-white shadow-sm transition-all;
+		border-color: #197aca;
+		color: #197aca;
+	}
+	.authorize-button:hover {
+		transform: translateY(-1px);
+		background-color: #eff6fd;
+	}
+	.register-button {
+		@apply py-2 px-3 mx-2 w-60 text-white text-lg rounded-2xl border border-white/20 shadow-lg transition-all;
+		background: linear-gradient(135deg, #197aca 0%, #0f5ea8 100%);
+	}
+	.register-button:hover {
+		transform: translateY(-1px);
+		color: #c9e7ff;
+		border-color: #c9e7ff;
+	}
+
+	.authorize-form-button {
+		@apply py-3 px-4 w-full text-white text-lg rounded-2xl border border-white/20 shadow-lg transition-all;
+		background: linear-gradient(135deg, #197aca 0%, #0f5ea8 100%);
+	}
+	.authorize-form-button:hover {
+		transform: translateY(-1px);
+		background: linear-gradient(135deg, #1d6db8 0%, #0f4f8b 100%);
+	}
+}
