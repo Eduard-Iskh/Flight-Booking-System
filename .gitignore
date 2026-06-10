@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.DS_Store
+
+code2/backend/pg_data_*/
+
+tex/tex/*.aux
+tex/tex/*.log
+tex/tex/*.out
+tex/tex/*.toc
